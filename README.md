@@ -1,5 +1,3 @@
-Oto propozycja przejrzystego pliku `README.md`, który możesz bezpośrednio wkleić do swojego projektu. Opisuje on zarówno działanie skryptu `activate.sh`, jak i przeznaczenie skryptów dla Raspberry Pi 4 i 5.
-
 ***
 
 # Sterowanie Robotem - Skrypty Uruchomieniowe
